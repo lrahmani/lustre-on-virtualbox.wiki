@@ -1,4 +1,4 @@
-1. Boot the OSS vm with `CentOS-7-x86_64-Minimal-1708.iso` as a live CD
+1. Boot the vm with `CentOS-7-x86_64-Minimal-1708.iso` as a live CD
 2. Install CentOS and reboot
 3. Configure network
 4. Install dependencies and recommended packages and tools
