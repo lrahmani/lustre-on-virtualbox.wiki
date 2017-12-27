@@ -30,6 +30,7 @@ https://downloads.hpdd.intel.com/public/lustre/latest-release/el7/server/RPMS/x8
 https://downloads.hpdd.intel.com/public/lustre/latest-release/el7/server/RPMS/x86_64/lustre-tests-2.10.2-1.el7.x86_64.rpm
 https://downloads.hpdd.intel.com/public/lustre/latest-release/el7/server/RPMS/x86_64/kmod-lustre-2.10.2-1.el7.x86_64.rpm
 https://downloads.hpdd.intel.com/public/lustre/latest-release/el7/server/RPMS/x86_64/kmod-lustre-osd-ldiskfs-2.10.2-1.el7.x86_64.rpm
+https://downloads.hpdd.intel.com/public/lustre/latest-release/el7/server/RPMS/x86_64/kmod-lustre-tests-2.10.2-1.el7.x86_64.rpm
 https://downloads.hpdd.intel.com/public/e2fsprogs/latest/el7/RPMS/x86_64/e2fsprogs-1.42.13.wc6-7.el7.x86_64.rpm
 https://downloads.hpdd.intel.com/public/e2fsprogs/latest/el7/RPMS/x86_64/e2fsprogs-libs-1.42.13.wc6-7.el7.x86_64.rpm
 https://downloads.hpdd.intel.com/public/e2fsprogs/latest/el7/RPMS/x86_64/libcom_err-1.42.13.wc6-7.el7.x86_64.rpm
@@ -40,7 +41,7 @@ Lustre servers uses a modified linux kernel as their OS.
 
 7. Install Lustre kernel RPM
 ```bash
-yum localinstall kernel-3.10.0-693.5.2.el7_lustre.x86_64.rpm
+yum localinstall kernel-3.10.0-693.5.2.el7_lustre.x86_64.rpm e2fsprogs-libs-1.42.13.wc6-7.el7.x86_64.rpm
 ```
 
 8. Install the Lustre kernel (replace the current one with lustre modified kernel)
@@ -49,10 +50,19 @@ yum localinstall kernel-3.10.0-693.5.2.el7_lustre.x86_64.rpm
 shutdown -r now
 ```
 
-9. Install Lustre modules
+9. Install `e2fsprogs` (Provides utilities for working with ext2/ext3/ext4 file systems)
 ```bash
+yum localinstall e2fsprogs-1.42.13.wc6-7.el7.x86_64.rpm  e2fsprogs-libs-1.42.13.wc6-7.el7.x86_64.rpm \
+libcom_err-1.42.13.wc6-7.el7.x86_64.rpm libss-1.42.13.wc6-7.el7.x86_64.rpm
+```
+10. Install Lustre modules
+```bash
+yum localinstall kmod-lustre-2.10.2-1.el7.x86_64.rpm kmod-lustre-osd-ldiskfs-2.10.2-1.el7.x86_64.rpm \
+lustre-2.10.2-1.el7.x86_64.rpm lustre-osd-ldiskfs-mount-2.10.2-1.el7.x86_64.rpm \
+lustre-iokit-2.10.2-1.el7.x86_64.rpm 
 ```
 
-10. Install `e2fsprogs` (Provides utilities for working with ext2/ext3/ext4 file systems)
+11. Install Lustre test modules
 ```bash
+yum localinstall kmod-lustre-tests-2.10.2-1.el7.x86_64.rpm lustre-tests-2.10.2-1.el7.x86_64.rpm
 ```
