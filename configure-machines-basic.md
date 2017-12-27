@@ -4,9 +4,9 @@
 4. Install dependencies and recommended packages and tools
 ```bash
 ## dependencies from http://lustre.ornl.gov/lustre101-courses/content/C1/L3/LustreBasicInstall.pdf, page 10
-yum install perl libgssglue net-snmp libyaml sg3_utils openmpi lsof rsync
+yum -y install perl libgssglue net-snmp libyaml sg3_utils openmpi lsof rsync
 ## useful tools
-yum install wget net-tools telnet 
+yum -y install wget net-tools telnet 
 ```
 5. Configure the system
 ```bash
