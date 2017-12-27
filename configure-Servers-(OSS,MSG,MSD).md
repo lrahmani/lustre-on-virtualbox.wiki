@@ -20,7 +20,7 @@ Lustre servers uses a modified linux kernel as their OS.
 
 3. Install Lustre kernel RPM
 ```bash
-yum localinstall kernel-3.10.0-693.5.2.el7_lustre.x86_64.rpm e2fsprogs-libs-1.42.13.wc6-7.el7.x86_64.rpm
+yum localinstall kernel-3.10.0-693.5.2.el7_lustre.x86_64.rpm 
 ```
 
 4. Install the Lustre kernel (replace the current one with lustre modified kernel)
