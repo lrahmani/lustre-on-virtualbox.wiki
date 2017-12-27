@@ -1,6 +1,6 @@
 1. Boot the vm with `CentOS-7-x86_64-Minimal-1708.iso` as a live CD
 2. Install CentOS and reboot
-3. Configure network
+3. Configure network adaptor as `NAT` on virtualbox
 4. Install dependencies and recommended packages and tools
 ```bash
 ## dependencies from http://lustre.ornl.gov/lustre101-courses/content/C1/L3/LustreBasicInstall.pdf, page 10
