@@ -38,14 +38,14 @@ At the highest level, the tutorial is structured as follows.
 
 ## Step by step tutorial
 
-- I.1. Provision the virtual cluster using `VBoxManage`
-- I.2. Prepare base-os virtual disk image and add it to nodes within the compute section of the cluster (i.e., `adminNode` and `computeNode`s)
+- I.1. [Provision the virtual cluster using `VBoxManage`]()
+- I.2. [Prepare base-os virtual disk image and add it to nodes within the compute section of the cluster (i.e., `adminNode` and `computeNode`s)](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-machines-basic)
 - II.1. Configure `adminNode` for NFS and DHCP servers and internet access
-- II.2. Configure `computeNode`s network
-- III.1. Prepare Lustre kernel-modified OS virtual disk images for its servers
-- III.2. Configure and deploy Lustre Manager Server (MGS) and Metadata Server (MDS)
-- III.3. Configure and deploy Lustre Object Storage Servers (OSSs)
-- III.4. Test deployed filesystem from compute nodes
+- II.2. [Configure `computeNode`s network](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-client)
+- III.1. [Prepare Lustre kernel-modified OS virtual disk images for its servers](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-Servers-(OSS,MSG,MSD))
+- III.2. [Configure and deploy Lustre Manager Server (MGS) and Metadata Server (MDS)]()https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-mgs-mds
+- III.3. [Configure and deploy Lustre Object Storage Servers (OSSs)](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-OSS)
+- III.4. [Configure Lustre clients (on `computeNode`s) and test deployed filesystem](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-client)
 
 ## Glossary
 
