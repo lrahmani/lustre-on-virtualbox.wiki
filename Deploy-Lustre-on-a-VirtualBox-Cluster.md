@@ -19,7 +19,7 @@ I am in no way a Lustre expert, this exists only to document the procedure and p
 
 #### Here is how the virtual cluster will look like by the end of this tutorial
 
-
+![virtual-cluster-arch](virtual-cluster-arch.png)
 
 ## Requirements
 
