@@ -23,7 +23,7 @@ I am in no way a Lustre expert, this exists only to document the procedure and p
 
 ## Requirements
 
-- A Linux host machine with at least 8Gb of RAM, connected to the internet
+- A Linux host machine with at least 8Gb of RAM and 22Gb of disk space, connected to the internet
 - Oracle's VirtualBox installed
 
 
