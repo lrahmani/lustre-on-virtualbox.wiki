@@ -23,17 +23,29 @@ I am in no way a Lustre expert, this exists only to document the procedure and p
 
 ## Requirements
 
-- A Linux host machine with at least 8Gb of RAM and 22Gb of disk space, connected to the internet
+- A Linux host machine with at least 8Gb of RAM and 22Gb of free disk space, connected to the internet
 - Oracle's VirtualBox installed
 
 
 
-## The big steps
+## The Big Steps
 
-At the highest level, tth tutorial is structured as follows.
+At the highest level, the tutorial is structured as follows.
 
-1. Create a virtual HPC-like cluster using Oracle's VirtualBox
-2. Configure the server
+- I. Create a virtual HPC-like architecture cluster using Oracle's VirtualBox
+- II. Configure the admin and compute nodes
+- III. Install and configure Lustre servers
+
+## Step by step tutorial
+
+- I.1. Provision the virtual cluster using `VBoxManage`
+- I.2. Prepare base-os virtual disk image and add it to nodes within the compute section of the cluster (i.e., `adminNode` and `computeNode`s)
+- II.1. Configure `adminNode` for NFS and DHCP servers and internet access
+- II.2. Configure `computeNode`s network
+- III.1. Prepare Lustre kernel-modified OS virtual disk images for its servers
+- III.2. Configure and deploy Lustre Manager Server (MGS) and Metadata Server (MDS)
+- III.3. Configure and deploy Lustre Object Storage Servers (OSSs)
+- III.4. Test deployed filesystem from compute nodes
 
 ## Glossary
 
@@ -41,13 +53,13 @@ VBox | Oracle's VirtualBox
 
 vm | virtual machine
 
-MGS | Luster Manager Server
+MGS | Luster ManaGer Server
 
 MDS | Lustre MetaData Server
 
 OSS | Lustre Object Storage Server
 
-MGT | Lustre Manager Target
+MGT | Lustre ManaGer Target
 
 MDT | Lustre MetaData Target
 
