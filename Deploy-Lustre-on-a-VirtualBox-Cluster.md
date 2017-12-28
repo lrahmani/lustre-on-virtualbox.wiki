@@ -34,7 +34,7 @@ At the highest level, the tutorial is structured as follows.
 
 - I. Create a virtual HPC-like architecture cluster using Oracle's VirtualBox
 - II. Configure the admin and compute nodes
-- III. Install and configure Lustre servers
+- III. Install and configure Lustre servers and clients
 
 ## Step by step tutorial
 
