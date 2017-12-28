@@ -26,32 +26,22 @@ I am in no way a Lustre expert, this exists only to document the procedure and p
 - A Linux host machine with at least 8Gb of RAM and 22Gb of free disk space, connected to the internet
 - Oracle's VirtualBox installed
 
-
-
-## The Big Steps
-
-At the highest level, the tutorial is structured as follows.
-
-- I. Create a virtual HPC-like architecture cluster using Oracle's VirtualBox
-- II. Configure the admin and compute nodes
-- III. Install and configure Lustre servers and clients
-
 ## Step by step tutorial
 
-- I.1. [Provision the virtual cluster using `VBoxManage`]()
-- I.2. [Prepare base-os virtual disk image and add it to nodes within the compute section of the cluster (i.e., `adminNode` and `computeNode`s)](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-machines-basic)
-- II.1. Configure `adminNode` for NFS and DHCP servers and internet access
-- II.2. [Configure `computeNode`s network](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-client)
-- III.1. [Prepare Lustre kernel-modified OS virtual disk images for its servers](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-Servers-(OSS,MSG,MSD))
-- III.2. [Configure and deploy Lustre Manager Server (MGS) and Metadata Server (MDS)]()https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-mgs-mds
-- III.3. [Configure and deploy Lustre Object Storage Servers (OSSs)](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-OSS)
-- III.4. [Configure Lustre clients (on `computeNode`s) and test deployed filesystem](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-client)
+1. [Provision the virtual cluster using `VBoxManage`]()
+2. [Prepare base-os virtual disk image and add it to nodes within the compute section of the cluster (i.e., `adminNode` and `computeNode`s)](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-machines-basic)
+3. Configure `adminNode` for NFS and DHCP servers and internet access
+4. [Configure `computeNode`s network](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-client)
+5. [Prepare Lustre kernel-modified OS virtual disk images for its servers](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-Servers-(OSS,MSG,MSD))
+6. [Configure and deploy Lustre Manager Server (MGS) and Metadata Server (MDS)](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-mgs-mds)
+7. [Configure and deploy Lustre Object Storage Servers (OSSs)](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-OSS)
+8. [Configure Lustre clients (on `computeNode`s) and test deployed filesystem](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-client)
 
 ## Glossary
 
 VBox | Oracle's VirtualBox
 
-vm | virtual machine
+VM | Virtual Machine
 
 MGS | Luster ManaGer Server
 
