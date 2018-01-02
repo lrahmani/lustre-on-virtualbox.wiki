@@ -26,7 +26,16 @@ I am in no way a Lustre expert, this exists only to document the procedure and p
 - A Linux host machine with at least 8Gb of RAM and 22Gb of free disk space, connected to the internet
 - Oracle's VirtualBox installed
 
+## Main steps
+- [Create a CentOS 7 minimal appliance, that will be the base of each VM installation](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-machines-basic)
+- [Install and configure Lustre servers](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-Servers-(OSS,MGS,MDS))
+  - [MGS/MDS](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-mgs-mds)
+  - [OSS](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-OSS)
+- [Install and configure Lustre clients](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-client)
+
 ## Step by step tutorial
+
+/!\ _**INPROGRESS**_ /!\
 
 1. [Provision the virtual cluster using `VBoxManage`](https://github.com/lrahmani/lustre-on-virtualbox/wiki/provision-cluster-vbox)
 2. [Prepare base-os virtual disk image and add it to nodes within the compute section of the cluster (i.e., `adminNode` and `computeNode`s)](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-machines-basic)
