@@ -28,7 +28,7 @@ I am in no way a Lustre expert, this exists only to document the procedure and p
 
 ## Step by step tutorial
 
-1. [Provision the virtual cluster using `VBoxManage`]()
+1. [Provision the virtual cluster using `VBoxManage`](https://github.com/lrahmani/lustre-on-virtualbox/wiki/provision-cluster-vbox)
 2. [Prepare base-os virtual disk image and add it to nodes within the compute section of the cluster (i.e., `adminNode` and `computeNode`s)](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-machines-basic)
 3. Configure `adminNode` for NFS and DHCP servers and internet access
 4. [Configure `computeNode`s network](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-client)
