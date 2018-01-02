@@ -1,4 +1,4 @@
-1. Install base-os, lustre linux kernel, and lustre packages [here](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-Servers-(OSS,MSG,MSD))
+1. Install base-os, lustre linux kernel, and lustre packages [here](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-Servers-(OSS,MGS,MDS))
 
 2. Configure the network, connect to `storageNET`
 ```bash
