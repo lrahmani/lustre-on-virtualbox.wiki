@@ -1,6 +1,6 @@
 Two OSTs are attached to `OSS1`: `OST2` and `OST3`.
 
-1. Install base-os, lustre linux kernel, and lustre packages [here](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-Servers-(OSS,MSG,MSD))
+1. Install base-os, lustre linux kernel, and lustre packages [here](https://github.com/lrahmani/lustre-on-virtualbox/wiki/configure-Servers-(OSS,MGS,MDS))
 
 2. Configure the network, attach `OSS1` to the `storageNET`
 ```bash
