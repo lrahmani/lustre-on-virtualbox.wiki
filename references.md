@@ -18,3 +18,13 @@
 - VirtualBox
   * [Official Online Manual](https://www.virtualbox.org/manual)
   * [Network Configuration in VirtualBox](https://www.thomas-krenn.com/en/wiki/Network_Configuration_in_VirtualBox#Bridged_networking)
+
+- NFS
+  * [Official HowTo](http://nfs.sourceforge.net/nfs-howto/index.html)
+    + [Set up NFS server](http://nfs.sourceforge.net/nfs-howto/ar01s03.html)
+    + [Set up NFS client](http://nfs.sourceforge.net/nfs-howto/ar01s04.html)
+  * [Official website](http://nfs.sourceforge.net/)
+  * [Red Hat Enterprise Linux 7 Storage Administration Guide](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/ch-nfs)
+
+- Firewalld setup
+  * v
