@@ -25,6 +25,7 @@
     + [Set up NFS client](http://nfs.sourceforge.net/nfs-howto/ar01s04.html)
   * [Official website](http://nfs.sourceforge.net/)
   * [Red Hat Enterprise Linux 7 Storage Administration Guide](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/ch-nfs)
+  * [NFS Server and Client Installation on CentOS 7](https://www.howtoforge.com/nfs-server-and-client-on-centos-7)
 
 - Firewalld setup
-  * v
+  * [CentOS 7 firewalld NAT router](https://www.mjhall.org/centos7-firewalld-nat-router/)
